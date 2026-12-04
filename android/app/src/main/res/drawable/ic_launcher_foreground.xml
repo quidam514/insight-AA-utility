@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.78"
+        android:scaleY="0.78"
+        android:translateY="-1">
+
+        <!-- Ground shadow -->
+        <group
+            android:pivotX="54"
+            android:pivotY="82"
+            android:scaleX="7.6"
+            android:scaleY="1">
+            <path android:pathData="M54,77a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="radial"
+                        android:centerX="54"
+                        android:centerY="82"
+                        android:gradientRadius="5">
+                        <item android:offset="0" android:color="#8C02060D" />
+                        <item android:offset="1" android:color="#0002060D" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
+
+        <!-- Electric road swoosh -->
+        <path
+            android:pathData="M22,86C42,89 68,85 88,78"
+            android:fillColor="#00000000"
+            android:strokeWidth="2.1"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="22"
+                    android:startY="86"
+                    android:endX="88"
+                    android:endY="79">
+                    <item android:offset="0" android:color="#0013D5F5" />
+                    <item android:offset="0.18" android:color="#FF13D5F5" />
+                    <item android:offset="0.62" android:color="#FF139EF2" />
+                    <item android:offset="0.86" android:color="#FF0864BD" />
+                    <item android:offset="1" android:color="#000864BD" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <group android:translateY="-4">
+            <!-- Gear with heartbeat -->
+            <path
+                android:pathData="M74,27.8L76.9,28.5L77.9,31.4L81.1,32.3L83.3,30.4L85.6,32.7L84.1,35.1L85.5,38.1L88.5,38.8L88.5,41.9L85.5,42.6L84.1,45.6L85.6,48L83.3,50.3L81.1,48.4L77.9,49.3L76.9,52.2L74,52.2L73,49.3L69.8,48.4L67.6,50.3L65.3,48L66.8,45.6L65.4,42.6L62.4,41.9L62.4,38.8L65.4,38.1L66.8,35.1L65.3,32.7L67.6,30.4L69.8,32.3L73,31.4L74,27.8ZM74,33.4A6.6,6.6 0 1,0 74,46.6A6.6,6.6 0 1,0 74,33.4Z"
+                android:fillType="evenOdd">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="linear"
+                        android:startX="64"
+                        android:startY="27"
+                        android:endX="84"
+                        android:endY="51">
+                        <item android:offset="0" android:color="#FFE6F1FA" />
+                        <item android:offset="1" android:color="#FF8FA9C0" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+            <path
+                android:pathData="M67.8,40H70.6L72.2,36.4L74.6,44L76.2,40H80.2"
+                android:fillColor="#00000000"
+                android:strokeColor="#FF13D5F5"
+                android:strokeWidth="1.9"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+
+        <!-- Coupe profile with inset glass and open wheel arches -->
+        <path
+            android:pathData="M20,66C20,63 22,61 25,60L31,58L39,49C42,46 46,45 51,45H55C61,45 65,47 69,51L74,56L84,58C88,59 90,62 90,65V68C90,70 89,71 87,71H82A8,8 0 0,0 66,71H42A8,8 0 0,0 26,71H24C22,71 20,69 20,66ZM35,57L42,50C44,48.5 47,48 51,48H53L51,57ZM55,57L57,48.2C61,48.7 64,50.4 67,53.7L70,57Z"
+            android:fillType="evenOdd">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="54"
+                    android:startY="45"
+                    android:endX="54"
+                    android:endY="71">
+                    <item android:offset="0" android:color="#FFF2F7FC" />
+                    <item android:offset="1" android:color="#FF8FA8BF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Headlight and taillight -->
+        <path
+            android:pathData="M83,60L87,61.2L87.6,63.5L82.2,62.4ZM22.5,62.7L27.5,61.6L27.2,64L21.8,65Z"
+            android:fillColor="#FF13D5F5" />
+
+        <!-- Wheels -->
+        <path
+            android:pathData="M34,66a6,6 0 1,0 0,12a6,6 0 1,0 0,-12ZM74,66a6,6 0 1,0 0,12a6,6 0 1,0 0,-12Z"
+            android:fillColor="#FF091525"
+            android:strokeColor="#FFADC6DB"
+            android:strokeWidth="1.5" />
+        <path
+            android:pathData="M34,69.6a2.4,2.4 0 1,0 0,4.8a2.4,2.4 0 1,0 0,-4.8ZM74,69.6a2.4,2.4 0 1,0 0,4.8a2.4,2.4 0 1,0 0,-4.8Z"
+            android:fillColor="#FFADC6DB" />
+    </group>
+</vector>

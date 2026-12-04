@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Midnight navy glass base -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF10253D" />
+                <item android:offset="0.55" android:color="#FF071322" />
+                <item android:offset="1" android:color="#FF040914" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Electric blue edge light, lower right -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="88"
+                android:centerY="94"
+                android:gradientRadius="56">
+                <item android:offset="0" android:color="#47139EF2" />
+                <item android:offset="1" android:color="#00139EF2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper-left glass sheen -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="14"
+                android:centerY="10"
+                android:gradientRadius="86">
+                <item android:offset="0" android:color="#24E7F5FF" />
+                <item android:offset="0.55" android:color="#09E7F5FF" />
+                <item android:offset="1" android:color="#00E7F5FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

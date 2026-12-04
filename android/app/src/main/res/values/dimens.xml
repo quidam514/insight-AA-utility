@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Geometry tokens mirroring design.md §19.3 / §19.6 / §21.5 -->
+<resources>
+    <!-- Spacing (4dp grid) -->
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_sm">12dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+    <dimen name="space_ml">20dp</dimen>
+    <dimen name="space_l">24dp</dimen>
+
+    <!-- Radii -->
+    <dimen name="radius_input">14dp</dimen>
+    <dimen name="radius_button">16dp</dimen>
+    <dimen name="radius_card">22dp</dimen>
+    <dimen name="radius_hero">28dp</dimen>
+
+    <!-- Controls -->
+    <dimen name="touch_min">48dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="card_elevation">1dp</dimen>
+</resources>

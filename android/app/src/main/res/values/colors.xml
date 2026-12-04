@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Foundation tokens from design.md -->
+    <color name="primary">#139EF2</color>
+    <color name="brand_cyan">#13D5F5</color>
+    <color name="brand_deep">#0864BD</color>
+    <color name="icon_background">#060D19</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#11243B</color>
+    <color name="on_primary_container">#13D5F5</color>
+    <color name="surface">#060D19</color>
+    <color name="surface_card">#0C1B2E</color>
+    <color name="surface_elevated">#11243B</color>
+    <color name="on_surface">#F2F7FC</color>
+    <color name="on_surface_variant">#B0C3D7</color>
+    <color name="text_muted">#8198B1</color>
+    <color name="outline">#1AA8F4</color>
+    <color name="outline_subtle">#1D3B5E</color>
+    <color name="surface_selected">#163854</color>
+    <color name="hero_start">#233E5B</color>
+    <color name="hero_center">#10243B</color>
+    <color name="hero_end">#0B192A</color>
+    <color name="hero_edge">#496480</color>
+    <color name="bg_gradient_start">#0B1A2C</color>
+    <color name="bg_gradient_end">#07182B</color>
+    <color name="error">#FF7385</color>
+    <color name="success">#47D6A2</color>
+    <color name="warning">#FFCB69</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft cyan halo behind the splash wordmark -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <gradient
+        android:type="radial"
+        android:gradientRadius="50%p"
+        android:startColor="#5513D5F5"
+        android:centerColor="#22139EF2"
+        android:endColor="#00060D19" />
+</shape>

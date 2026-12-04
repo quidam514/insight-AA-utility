@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/space_l"
+        android:paddingTop="@dimen/space_s"
+        android:paddingBottom="@dimen/space_sm">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cockpit_hero"
+            android:orientation="vertical"
+            android:padding="@dimen/space_m">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cockpit_intake"
+                android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+                android:textColor="@color/on_surface_variant" />
+
+            <TextView
+                android:id="@+id/package_source"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:breakStrategy="balanced"
+                android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+                android:textColor="@color/on_surface" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_m"
+            android:accessibilityHeading="true"
+            android:text="@string/cockpit_profile"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="@color/on_surface"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/kind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s">
+
+            <RadioButton
+                android:id="@+id/kind_game"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/cockpit_profile"
+                android:drawableEnd="@drawable/ic_profile_parked"
+                android:drawablePadding="@dimen/space_s"
+                android:buttonTint="@color/outline"
+                android:foreground="?attr/selectableItemBackground"
+                android:minHeight="@dimen/touch_min"
+                android:padding="@dimen/space_sm"
+                android:textColor="@color/on_surface"
+                android:checked="true"
+                android:text="@string/kind_game" />
+
+            <RadioButton
+                android:id="@+id/kind_navigation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:background="@drawable/cockpit_profile"
+                android:drawableEnd="@drawable/ic_profile_navigation"
+                android:drawablePadding="@dimen/space_s"
+                android:buttonTint="@color/outline"
+                android:foreground="?attr/selectableItemBackground"
+                android:minHeight="@dimen/touch_min"
+                android:padding="@dimen/space_sm"
+                android:textColor="@color/on_surface"
+                android:text="@string/kind_navigation" />
+        </RadioGroup>
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/use_root"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:minHeight="@dimen/touch_min"
+            android:text="@string/use_root"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/profile_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:accessibilityLiveRegion="polite"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="@color/on_surface_variant" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/gamepad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_sm"
+            android:background="@drawable/cockpit_profile"
+            android:drawableEnd="@drawable/ic_option_controller"
+            android:drawablePadding="@dimen/space_s"
+            android:foreground="?attr/selectableItemBackground"
+            android:minHeight="@dimen/touch_min"
+            android:padding="@dimen/space_sm"
+            android:text="@string/gamepad"
+            android:textColor="@color/on_surface" />
+    </LinearLayout>
+</ScrollView>
